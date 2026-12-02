@@ -1,6 +1,6 @@
 {
-  "version": 51,
-  "updatedAt": "2026-11-30",
+  "version": 52,
+  "updatedAt": "2026-12-02",
   "sourceNote": "依 2025–2026 台灣充電市場公開報導與 AmpGO／Analytics OCR 回報整理；含全國特急電、EVRun、淞和快充、Acon-eco、EVAPE、ECAR、INPOWER 等。 Operators may include countries[] for picker filtering by device region.",
   "operators": [
     {
@@ -779,14 +779,17 @@
       "displayName": "BMW",
       "aliases": [
         "BMW",
-        "BMW充電,蘭陽鎔德"
+        "BMW充電,蘭陽鎔德",
+        "ビー・エム・ダブリュー",
+        "モトーレン"
       ],
       "parser": null,
       "rank": 43,
       "brandColor": "#1C69D4",
       "symbolName": "bolt.fill",
       "countries": [
-        "TW"
+        "TW",
+        "JP"
       ]
     },
     {
@@ -913,14 +916,16 @@
         "Audi",
         "奧迪",
         "Audi充電",
-        "AUDI充電"
+        "AUDI充電",
+        "アウディ"
       ],
       "parser": null,
       "rank": 50,
       "brandColor": "#BB0A30",
       "symbolName": "car.side.fill",
       "countries": [
-        "TW"
+        "TW",
+        "JP"
       ]
     },
     {
@@ -931,14 +936,17 @@
         "Volkswagen",
         "福斯",
         "VW充電",
-        "Volkswagen充電"
+        "Volkswagen充電",
+        "Volkswagen",
+        "フォルクスワーゲン"
       ],
       "parser": null,
       "rank": 51,
       "brandColor": "#001E50",
       "symbolName": "car.side.fill",
       "countries": [
-        "TW"
+        "TW",
+        "JP"
       ]
     },
     {
@@ -1236,7 +1244,9 @@
         "トヨタ",
         "トヨタモビリティ",
         "ネッツトヨタ",
-        "カローラ"
+        "カローラ",
+        "トヨペット",
+        "Toyopet"
       ],
       "parser": null,
       "rank": 71,
@@ -1458,6 +1468,319 @@
       ]
     },
     {
+      "id": "tokyo-road-parking",
+      "displayName": "東京都道路整備保全公社",
+      "aliases": [
+        "東京都道路整備保全公社",
+        "公益財団法人東京都道路整備保全公社",
+        "道路整備保全公社",
+        "TMPC",
+        "都営駐車場"
+      ],
+      "parser": null,
+      "rank": 86,
+      "brandColor": "#546E7A",
+      "symbolName": "parkingsign.circle.fill",
+      "countries": [
+        "JP"
+      ]
+    },
+    {
+      "id": "autobacs",
+      "displayName": "オートバックス",
+      "aliases": [
+        "オートバックス",
+        "スーパーオートバックス",
+        "AUTOBACS"
+      ],
+      "parser": null,
+      "rank": 87,
+      "brandColor": "#546E7A",
+      "symbolName": "wrench.and.screwdriver.fill",
+      "countries": [
+        "JP"
+      ]
+    },
+    {
+      "id": "ito-yokado",
+      "displayName": "イトーヨーカドー",
+      "aliases": [
+        "イトーヨーカドー",
+        "イトーヨーカ堂",
+        "株式会社イトーヨーカ堂",
+        "Ito-Yokado"
+      ],
+      "parser": null,
+      "rank": 88,
+      "brandColor": "#546E7A",
+      "symbolName": "bag.fill",
+      "countries": [
+        "JP"
+      ]
+    },
+    {
+      "id": "olympic",
+      "displayName": "オリンピック",
+      "aliases": [
+        "オリンピック",
+        "Olympic",
+        "株式会社 Olympic",
+        "おりーぶ"
+      ],
+      "parser": null,
+      "rank": 89,
+      "brandColor": "#546E7A",
+      "symbolName": "bag.fill",
+      "countries": [
+        "JP"
+      ]
+    },
+    {
+      "id": "aeon",
+      "displayName": "イオン AEON",
+      "aliases": [
+        "イオン",
+        "AEON",
+        "イオンモール",
+        "イオンリテール",
+        "WAON"
+      ],
+      "parser": null,
+      "rank": 91,
+      "brandColor": "#546E7A",
+      "symbolName": "bag.fill",
+      "countries": [
+        "JP"
+      ]
+    },
+    {
+      "id": "lawson",
+      "displayName": "ローソン",
+      "aliases": [
+        "ローソン",
+        "LAWSON",
+        "株式会社ローソン"
+      ],
+      "parser": null,
+      "rank": 92,
+      "brandColor": "#546E7A",
+      "symbolName": "bag.fill",
+      "countries": [
+        "JP"
+      ]
+    },
+    {
+      "id": "nitori",
+      "displayName": "ニトリ",
+      "aliases": [
+        "ニトリ",
+        "NITORI",
+        "株式会社ニトリホールディングス"
+      ],
+      "parser": null,
+      "rank": 93,
+      "brandColor": "#546E7A",
+      "symbolName": "bag.fill",
+      "countries": [
+        "JP"
+      ]
+    },
+    {
+      "id": "mitsubishi-estate",
+      "displayName": "三菱地所",
+      "aliases": [
+        "三菱地所",
+        "三菱地所株式会社",
+        "三菱地所パークス"
+      ],
+      "parser": null,
+      "rank": 94,
+      "brandColor": "#546E7A",
+      "symbolName": "building.2.fill",
+      "countries": [
+        "JP"
+      ]
+    },
+    {
+      "id": "lotas",
+      "displayName": "ロータス",
+      "aliases": [
+        "ロータス",
+        "ロータスクラブ",
+        "LOTAS"
+      ],
+      "parser": null,
+      "rank": 95,
+      "brandColor": "#546E7A",
+      "symbolName": "wrench.and.screwdriver.fill",
+      "countries": [
+        "JP"
+      ]
+    },
+    {
+      "id": "life-supermarket",
+      "displayName": "ライフ",
+      "aliases": [
+        "ライフ",
+        "株式会社ライフコーポレーション",
+        "LIFE"
+      ],
+      "parser": null,
+      "rank": 96,
+      "brandColor": "#546E7A",
+      "symbolName": "bag.fill",
+      "countries": [
+        "JP"
+      ]
+    },
+    {
+      "id": "fuji-retail",
+      "displayName": "フジ",
+      "aliases": [
+        "フジ",
+        "フジグラン",
+        "株式会社フジ"
+      ],
+      "parser": null,
+      "rank": 97,
+      "brandColor": "#546E7A",
+      "symbolName": "bag.fill",
+      "countries": [
+        "JP"
+      ]
+    },
+    {
+      "id": "shutoko",
+      "displayName": "首都高",
+      "aliases": [
+        "首都高",
+        "首都高速道路",
+        "首都高速道路サービス株式会社",
+        "Shutoko"
+      ],
+      "parser": null,
+      "rank": 98,
+      "brandColor": "#546E7A",
+      "symbolName": "road.lanes",
+      "countries": [
+        "JP"
+      ]
+    },
+    {
+      "id": "shimachu",
+      "displayName": "島忠 HOME'S",
+      "aliases": [
+        "島忠",
+        "ホームズ",
+        "島忠ホームズ",
+        "株式会社島忠"
+      ],
+      "parser": null,
+      "rank": 99,
+      "brandColor": "#546E7A",
+      "symbolName": "bag.fill",
+      "countries": [
+        "JP"
+      ]
+    },
+    {
+      "id": "tonden",
+      "displayName": "とんでん",
+      "aliases": [
+        "とんでん",
+        "株式会社とんでんホールディングス"
+      ],
+      "parser": null,
+      "rank": 100,
+      "brandColor": "#546E7A",
+      "symbolName": "bag.fill",
+      "countries": [
+        "JP"
+      ]
+    },
+    {
+      "id": "ministop",
+      "displayName": "ミニストップ",
+      "aliases": [
+        "ミニストップ",
+        "MINISTOP",
+        "ミニストップ株式会社"
+      ],
+      "parser": null,
+      "rank": 101,
+      "brandColor": "#546E7A",
+      "symbolName": "bag.fill",
+      "countries": [
+        "JP"
+      ]
+    },
+    {
+      "id": "npc24h",
+      "displayName": "NPC24H",
+      "aliases": [
+        "NPC24H",
+        "日本パーキング",
+        "日本パーキング株式会社"
+      ],
+      "parser": null,
+      "rank": 102,
+      "brandColor": "#546E7A",
+      "symbolName": "parkingsign.circle.fill",
+      "countries": [
+        "JP"
+      ]
+    },
+    {
+      "id": "mori-building",
+      "displayName": "森ビル",
+      "aliases": [
+        "森ビル",
+        "森ビル株式会社",
+        "Mori Building"
+      ],
+      "parser": null,
+      "rank": 103,
+      "brandColor": "#546E7A",
+      "symbolName": "building.2.fill",
+      "countries": [
+        "JP"
+      ]
+    },
+    {
+      "id": "mercedes-benz",
+      "displayName": "Mercedes-Benz",
+      "aliases": [
+        "Mercedes-Benz",
+        "メルセデス・ベンツ",
+        "メルセデス",
+        "シュテルン"
+      ],
+      "parser": null,
+      "rank": 104,
+      "brandColor": "#546E7A",
+      "symbolName": "car.fill",
+      "countries": [
+        "JP"
+      ]
+    },
+    {
+      "id": "suzuki",
+      "displayName": "Suzuki",
+      "aliases": [
+        "Suzuki",
+        "スズキ",
+        "スズキアリーナ",
+        "スズキ販売"
+      ],
+      "parser": null,
+      "rank": 105,
+      "brandColor": "#546E7A",
+      "symbolName": "car.fill",
+      "countries": [
+        "JP"
+      ]
+    },
+    {
       "id": "home-charger",
       "displayName": "家用充電樁",
       "aliases": [
@@ -1470,7 +1793,7 @@
         "Homecharger"
       ],
       "parser": null,
-      "rank": 90,
+      "rank": 190,
       "brandColor": "#2E7D32",
       "symbolName": "house.fill",
       "countries": [
@@ -1536,7 +1859,7 @@
       "displayName": "其他",
       "aliases": [],
       "parser": null,
-      "rank": 99,
+      "rank": 199,
       "isCustom": true,
       "brandColor": "#9E9E9E",
       "symbolName": "ellipsis.circle.fill",
