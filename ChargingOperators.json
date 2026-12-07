@@ -1,5 +1,5 @@
 {
-  "version": 55,
+  "version": 56,
   "updatedAt": "2026-12-07",
   "sourceNote": "依 2025–2026 台灣充電市場公開報導與 AmpGO／Analytics OCR 回報整理；含全國特急電、EVRun、淞和快充、Acon-eco、EVAPE、ECAR、INPOWER 等。 Operators may include countries[] for picker filtering by device region.",
   "operators": [
@@ -15,7 +15,7 @@
       ],
       "parser": "evoasis",
       "rank": 1,
-      "brandColor": "#00B4A6",
+      "brandColor": "#01B3C4",
       "symbolName": "leaf.fill",
       "countries": [
         "TW"
