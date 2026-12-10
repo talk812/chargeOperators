@@ -1,0 +1,44 @@
+name: catalog version
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  version-increases:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.sha || github.sha }}
+
+      - name: Operators changed only with a higher version
+        env:
+          CATALOG_BASE: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event.before }}
+        run: python3 scripts/check_catalog_version.py
+
+      - name: Historical misses still fail
+        run: |
+          set -eu
+          fail=0
+          for sha in \
+            ed9516d650c46f80137146fbc8596d3bcf1d2eec \
+            f522cbabb57a17357253346253ca416c1de2b5a4 \
+            7b8951cd4582bc3eb872f436666059a50f2cafe9 \
+            5a292158bf5c0f09aa704a479deb6170ef4736c1 \
+            caa24ef9ebeb675a994505fac525776c01e2ccd2
+          do
+            if python3 scripts/check_catalog_version.py --commit "$sha"; then
+              echo "expected $sha to fail"
+              fail=1
+            fi
+          done
+          exit "$fail"
+
+      - name: Current main still passes
+        run: python3 scripts/check_catalog_version.py --commit 111e02a39ee34113f75f5853f91aa8100104ae16
