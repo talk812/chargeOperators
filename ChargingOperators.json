@@ -1,6 +1,6 @@
 {
-  "version": 56,
-  "updatedAt": "2026-12-07",
+  "version": 57,
+  "updatedAt": "2026-12-10",
   "sourceNote": "依 2025–2026 台灣充電市場公開報導與 AmpGO／Analytics OCR 回報整理；含全國特急電、EVRun、淞和快充、Acon-eco、EVAPE、ECAR、INPOWER 等。 Operators may include countries[] for picker filtering by device region.",
   "operators": [
     {
@@ -37,11 +37,12 @@
       ],
       "parser": "evalue",
       "rank": 2,
-      "brandColor": "#0B4F9C",
+      "brandColor": "#133656",
       "symbolName": "ev.charger.fill",
       "countries": [
         "TW"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/evalue-badge.png"
     },
     {
       "id": "u-power",
@@ -56,11 +57,12 @@
       ],
       "parser": "u-power",
       "rank": 3,
-      "brandColor": "#FF6A00",
+      "brandColor": "#017D87",
       "symbolName": "bolt.car.fill",
       "countries": [
         "TW"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/u-power-badge.png"
     },
     {
       "id": "tesla",
@@ -81,7 +83,8 @@
       "countries": [
         "TW",
         "JP"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/tesla-badge.png"
     },
     {
       "id": "icharging",
@@ -95,14 +98,15 @@
       ],
       "parser": null,
       "rank": 5,
-      "brandColor": "#00A3B5",
+      "brandColor": "#C11919",
       "symbolName": "ev.charger.fill",
       "countries": [
         "TW"
       ],
       "paymentApps": [
         "evoasis"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/icharging-badge.png"
     },
     {
       "id": "tail",
@@ -115,14 +119,15 @@
       ],
       "parser": "tail",
       "rank": 6,
-      "brandColor": "#8DC63F",
+      "brandColor": "#DDFA46",
       "symbolName": "bolt.circle.fill",
       "countries": [
         "TW"
       ],
       "paymentApps": [
         "evoasis"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/tail-badge.png"
     },
     {
       "id": "starship",
@@ -137,14 +142,15 @@
       ],
       "parser": "starship",
       "rank": 7,
-      "brandColor": "#0D1B4C",
+      "brandColor": "#2B6FE0",
       "symbolName": "star.fill",
       "countries": [
         "TW"
       ],
       "paymentApps": [
         "parking-online"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/starship-badge.png"
     },
     {
       "id": "cloud-leopard",
@@ -173,11 +179,12 @@
       ],
       "parser": null,
       "rank": 9,
-      "brandColor": "#F9A825",
+      "brandColor": "#FBC600",
       "symbolName": "car.fill",
       "countries": [
         "TW"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/twn-taxi-badge.png"
     },
     {
       "id": "uspace",
@@ -190,11 +197,12 @@
       ],
       "parser": "uspace",
       "rank": 10,
-      "brandColor": "#2F2A7A",
+      "brandColor": "#0A0A0A",
       "symbolName": "parkingsign.circle.fill",
       "countries": [
         "TW"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/uspace-badge.png"
     },
     {
       "id": "gogoro",
@@ -208,11 +216,12 @@
       ],
       "parser": null,
       "rank": 11,
-      "brandColor": "#00A651",
+      "brandColor": "#14D38A",
       "symbolName": "scooter",
       "countries": [
         "TW"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/gogoro-badge.png"
     },
     {
       "id": "teld",
@@ -224,11 +233,12 @@
       ],
       "parser": null,
       "rank": 12,
-      "brandColor": "#0D47A1",
+      "brandColor": "#19A3E0",
       "symbolName": "ev.charger.fill",
       "countries": [
         "TW"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/teld-badge.png"
     },
     {
       "id": "star-charge",
@@ -244,7 +254,8 @@
       "symbolName": "star.circle.fill",
       "countries": [
         "TW"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/star-charge-badge.png"
     },
     {
       "id": "yes-charging",
@@ -260,11 +271,12 @@
       ],
       "parser": "yes-charging",
       "rank": 14,
-      "brandColor": "#EC008C",
+      "brandColor": "#39AB3C",
       "symbolName": "hand.thumbsup.fill",
       "countries": [
         "TW"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/yes-charging-badge.png"
     },
     {
       "id": "mycharge",
@@ -313,11 +325,12 @@
       ],
       "parser": "delta",
       "rank": 17,
-      "brandColor": "#0070C0",
+      "brandColor": "#0087DC",
       "symbolName": "building.2.fill",
       "countries": [
         "TW"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/delta-badge.png"
     },
     {
       "id": "fet-ev",
@@ -334,11 +347,12 @@
       ],
       "parser": null,
       "rank": 18,
-      "brandColor": "#4CAF50",
+      "brandColor": "#E2231A",
       "symbolName": "antenna.radiowaves.left.and.right",
       "countries": [
         "TW"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/fet-ev-badge.png"
     },
     {
       "id": "twm-ev",
@@ -370,11 +384,12 @@
       ],
       "parser": null,
       "rank": 20,
-      "brandColor": "#212121",
+      "brandColor": "#00B5C0",
       "symbolName": "car.side.fill",
       "countries": [
         "TW"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/nio-badge.png"
     },
     {
       "id": "lemon-power",
@@ -403,11 +418,12 @@
       ],
       "parser": "dian-xiao-er",
       "rank": 22,
-      "brandColor": "#00A0A0",
+      "brandColor": "#241816",
       "symbolName": "bolt.horizontal.fill",
       "countries": [
         "TW"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/dian-xiao-er-badge.png"
     },
     {
       "id": "che-che",
@@ -420,11 +436,12 @@
       ],
       "parser": "che-che",
       "rank": 23,
-      "brandColor": "#5E35B1",
+      "brandColor": "#16D91E",
       "symbolName": "creditcard.fill",
       "countries": [
         "TW"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/che-che-badge.png"
     },
     {
       "id": "linbros",
@@ -437,11 +454,12 @@
       ],
       "parser": "linbros",
       "rank": 24,
-      "brandColor": "#0D47A1",
+      "brandColor": "#1E9E9A",
       "symbolName": "bolt.square.fill",
       "countries": [
         "TW"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/linbros-badge.png"
     },
     {
       "id": "evez",
@@ -451,14 +469,15 @@
       ],
       "parser": "evez",
       "rank": 25,
-      "brandColor": "#1E88E5",
+      "brandColor": "#3FB3B0",
       "symbolName": "bolt.car.fill",
       "countries": [
         "TW"
       ],
       "paymentApps": [
         "evoasis"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/evez-badge.png"
     },
     {
       "id": "charging-blok",
@@ -494,11 +513,12 @@
       ],
       "parser": null,
       "rank": 27,
-      "brandColor": "#546E7A",
+      "brandColor": "#1E8C86",
       "symbolName": "bolt.car.fill",
       "countries": [
         "TW"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/shark-parking-badge.png"
     },
     {
       "id": "parking-online",
@@ -548,11 +568,12 @@
       ],
       "parser": "npc-express",
       "rank": 30,
-      "brandColor": "#C62828",
+      "brandColor": "#1F8BDA",
       "symbolName": "bolt.fill",
       "countries": [
         "TW"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/npc-express-badge.png"
     },
     {
       "id": "dara",
@@ -566,11 +587,12 @@
       ],
       "parser": "dara",
       "rank": 31,
-      "brandColor": "#3949AB",
+      "brandColor": "#4DB39E",
       "symbolName": "bolt.circle.fill",
       "countries": [
         "TW"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/dara-badge.png"
     },
     {
       "id": "evbar",
@@ -584,11 +606,12 @@
       ],
       "parser": "evbar",
       "rank": 32,
-      "brandColor": "#00A7A7",
+      "brandColor": "#1E1870",
       "symbolName": "ev.charger.fill",
       "countries": [
         "TW"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/evbar-badge.png"
     },
     {
       "id": "evrun",
@@ -601,11 +624,12 @@
       ],
       "parser": null,
       "rank": 33,
-      "brandColor": "#E53935",
+      "brandColor": "#8CC63F",
       "symbolName": "bolt.car.fill",
       "countries": [
         "TW"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/evrun-badge.png"
     },
     {
       "id": "songhe",
@@ -637,11 +661,12 @@
       ],
       "parser": null,
       "rank": 35,
-      "brandColor": "#43A047",
+      "brandColor": "#1E8FD0",
       "symbolName": "leaf.fill",
       "countries": [
         "TW"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/acon-eco-badge.png"
     },
     {
       "id": "evape",
@@ -712,11 +737,12 @@
       ],
       "parser": null,
       "rank": 39,
-      "brandColor": "#00ACC1",
+      "brandColor": "#3A0D5A",
       "symbolName": "cloud.fill",
       "countries": [
         "TW"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/noodoe-badge.png"
     },
     {
       "id": "innokloud",
@@ -750,11 +776,12 @@
       ],
       "parser": null,
       "rank": 41,
-      "brandColor": "#00897B",
+      "brandColor": "#1E6FC8",
       "symbolName": "bolt.horizontal.fill",
       "countries": [
         "TW"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/jinpower-badge.png"
     },
     {
       "id": "hiev",
@@ -767,14 +794,15 @@
       ],
       "parser": null,
       "rank": 42,
-      "brandColor": "#546E7A",
+      "brandColor": "#0B4A52",
       "symbolName": "bolt.fill",
       "countries": [
         "TW"
       ],
       "paymentApps": [
         "evoasis"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/hiev-badge.png"
     },
     {
       "id": "bmw",
@@ -881,14 +909,15 @@
       ],
       "parser": null,
       "rank": 48,
-      "brandColor": "#0288D1",
+      "brandColor": "#1E2A55",
       "symbolName": "cloud.fill",
       "countries": [
         "TW"
       ],
       "paymentApps": [
         "evoasis"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/wincharge-badge.png"
     },
     {
       "id": "heyun",
@@ -904,11 +933,12 @@
       ],
       "parser": null,
       "rank": 49,
-      "brandColor": "#C62828",
+      "brandColor": "#D21C2C",
       "symbolName": "car.fill",
       "countries": [
         "TW"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/heyun-badge.png"
     },
     {
       "id": "audi",
@@ -1032,11 +1062,12 @@
       ],
       "parser": null,
       "rank": 56,
-      "brandColor": "#546E7A",
+      "brandColor": "#0B0B0B",
       "symbolName": "bolt.fill",
       "countries": [
         "TW"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/palcom-badge.png"
     },
     {
       "id": "jia-parking",
@@ -1199,11 +1230,12 @@
       ],
       "parser": null,
       "rank": 68,
-      "brandColor": "#83B81A",
+      "brandColor": "#1BA9E1",
       "symbolName": "bolt.fill",
       "countries": [
         "TW"
-      ]
+      ],
+      "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/acer-ats-badge.png"
     },
     {
       "id": "e-mobility-power",
