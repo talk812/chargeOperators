@@ -1,0 +1,41 @@
+name: catalog updatedAt
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  updated-at-is-a-day:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.sha || github.sha }}
+
+      - name: updatedAt is a calendar day
+        env:
+          CATALOG_BASE: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event.before }}
+        run: python3 scripts/check_catalog_updated_at.py
+
+      - name: Historical timestamps still fail
+        run: |
+          set -eu
+          fail=0
+          for sha in \
+            f6a30fbcdc74cf282769c0e0e6fa6078d7afe657 \
+            f8ed23a560358b3d25eb3a198d906265da2cfdf3
+          do
+            if python3 scripts/check_catalog_updated_at.py --commit "$sha"; then
+              echo "expected $sha to fail"
+              fail=1
+            fi
+          done
+          exit "$fail"
+
+      - name: Current main still passes
+        run: python3 scripts/check_catalog_updated_at.py --commit 111e02a39ee34113f75f5853f91aa8100104ae16
