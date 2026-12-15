@@ -1,5 +1,5 @@
 {
-  "version": 59,
+  "version": 60,
   "updatedAt": "2026-12-15",
   "sourceNote": "依 2025–2026 台灣充電市場公開報導與 AmpGO／Analytics OCR 回報整理；含全國特急電、EVRun、淞和快充、Acon-eco、EVAPE、ECAR、INPOWER 等。 Operators may include countries[] for picker filtering by device region.",
   "operators": [
@@ -2142,6 +2142,336 @@
       "parser": null,
       "rank": 121,
       "brandColor": "#FFC20E",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "SG"
+      ]
+    },
+    {
+      "id": "mnl-solutions",
+      "displayName": "MNL Solutions",
+      "aliases": [
+        "MNL Solutions",
+        "Mnl Solutions Pte. Ltd."
+      ],
+      "parser": null,
+      "rank": 122,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "SG"
+      ]
+    },
+    {
+      "id": "great-charge",
+      "displayName": "Great Charge",
+      "aliases": [
+        "Great Charge",
+        "Great Charge Pte. Ltd."
+      ],
+      "parser": null,
+      "rank": 123,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "SG"
+      ]
+    },
+    {
+      "id": "fastparkncharge",
+      "displayName": "Fastparkncharge",
+      "aliases": [
+        "Fastparkncharge",
+        "Fastparkncharge Pte. Ltd."
+      ],
+      "parser": null,
+      "rank": 124,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "SG"
+      ]
+    },
+    {
+      "id": "ev-mobility",
+      "displayName": "EV Mobility",
+      "aliases": [
+        "EV Mobility",
+        "Ev Mobility Pte. Ltd."
+      ],
+      "parser": null,
+      "rank": 125,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "SG"
+      ]
+    },
+    {
+      "id": "ked-energy",
+      "displayName": "KED Energy",
+      "aliases": [
+        "KED Energy",
+        "Ked Energy Pte. Ltd."
+      ],
+      "parser": null,
+      "rank": 126,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "SG"
+      ]
+    },
+    {
+      "id": "novowatt",
+      "displayName": "Novowatt",
+      "aliases": [
+        "Novowatt",
+        "Novowatt Pte. Ltd."
+      ],
+      "parser": null,
+      "rank": 127,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "SG"
+      ]
+    },
+    {
+      "id": "eigen-energy",
+      "displayName": "Eigen Energy",
+      "aliases": [
+        "Eigen Energy",
+        "Eigen Energy Pte. Ltd."
+      ],
+      "parser": null,
+      "rank": 128,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "SG"
+      ]
+    },
+    {
+      "id": "st-engineering-urban-solutions",
+      "displayName": "ST Engineering Urban Solutions",
+      "aliases": [
+        "ST Engineering Urban Solutions",
+        "St Engineering Urban Solutions Ltd."
+      ],
+      "parser": null,
+      "rank": 129,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "SG"
+      ]
+    },
+    {
+      "id": "busways-sg",
+      "displayName": "Busways",
+      "aliases": [
+        "Busways",
+        "Busways Pte. Ltd."
+      ],
+      "parser": null,
+      "rank": 130,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "SG"
+      ]
+    },
+    {
+      "id": "city-energy-go",
+      "displayName": "City Energy Go",
+      "aliases": [
+        "City Energy Go",
+        "City Energy Go Pte. Ltd."
+      ],
+      "parser": null,
+      "rank": 131,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "SG"
+      ]
+    },
+    {
+      "id": "evone-charging",
+      "displayName": "Evone Charging",
+      "aliases": [
+        "Evone Charging",
+        "Evone Charging Pte. Ltd."
+      ],
+      "parser": null,
+      "rank": 132,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "SG"
+      ]
+    },
+    {
+      "id": "solateks",
+      "displayName": "Solateks",
+      "aliases": [
+        "Solateks",
+        "Solateks Pte. Ltd."
+      ],
+      "parser": null,
+      "rank": 133,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "SG"
+      ]
+    },
+    {
+      "id": "up-solutions",
+      "displayName": "Up Solutions",
+      "aliases": [
+        "Up Solutions",
+        "Up Solutions Pte. Ltd."
+      ],
+      "parser": null,
+      "rank": 134,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "SG"
+      ]
+    },
+    {
+      "id": "union-gas",
+      "displayName": "Union Gas",
+      "aliases": [
+        "Union Gas",
+        "Union Gas Pte. Ltd."
+      ],
+      "parser": null,
+      "rank": 135,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "SG"
+      ]
+    },
+    {
+      "id": "airetec",
+      "displayName": "Airetec",
+      "aliases": [
+        "Airetec",
+        "Airetec Pte. Ltd."
+      ],
+      "parser": null,
+      "rank": 136,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "SG"
+      ]
+    },
+    {
+      "id": "wes-cares-energy",
+      "displayName": "Wes Cares Energy",
+      "aliases": [
+        "Wes Cares Energy",
+        "Wes Cares Energy Pte. Ltd."
+      ],
+      "parser": null,
+      "rank": 137,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "SG"
+      ]
+    },
+    {
+      "id": "eneready",
+      "displayName": "Eneready",
+      "aliases": [
+        "Eneready",
+        "Eneready Pte. Ltd."
+      ],
+      "parser": null,
+      "rank": 138,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "SG"
+      ]
+    },
+    {
+      "id": "g-tech",
+      "displayName": "G. Tech",
+      "aliases": [
+        "G. Tech",
+        "G. Tech Pte. Ltd."
+      ],
+      "parser": null,
+      "rank": 139,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "SG"
+      ]
+    },
+    {
+      "id": "iwow-technology",
+      "displayName": "iWOW Technology",
+      "aliases": [
+        "iWOW Technology",
+        "Iwow Technology Limited"
+      ],
+      "parser": null,
+      "rank": 140,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "SG"
+      ]
+    },
+    {
+      "id": "electric-sg",
+      "displayName": "Electric",
+      "aliases": [
+        "Electric",
+        "Electric Pte. Ltd."
+      ],
+      "parser": null,
+      "rank": 141,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "SG"
+      ]
+    },
+    {
+      "id": "p-parking-international",
+      "displayName": "P-Parking International",
+      "aliases": [
+        "P-Parking International",
+        "P-Parking International Pte Ltd"
+      ],
+      "parser": null,
+      "rank": 142,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "SG"
+      ]
+    },
+    {
+      "id": "alpina-energy",
+      "displayName": "Alpina Energy",
+      "aliases": [
+        "Alpina Energy",
+        "Alpina Energy Pte. Ltd."
+      ],
+      "parser": null,
+      "rank": 143,
+      "brandColor": "#6B7280",
       "symbolName": "bolt.fill",
       "countries": [
         "SG"
