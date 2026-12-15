@@ -1,5 +1,5 @@
 {
-  "version": 58,
+  "version": 59,
   "updatedAt": "2026-12-15",
   "sourceNote": "依 2025–2026 台灣充電市場公開報導與 AmpGO／Analytics OCR 回報整理；含全國特急電、EVRun、淞和快充、Acon-eco、EVAPE、ECAR、INPOWER 等。 Operators may include countries[] for picker filtering by device region.",
   "operators": [
@@ -83,7 +83,8 @@
       "countries": [
         "TW",
         "JP",
-        "HK"
+        "HK",
+        "SG"
       ],
       "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/tesla-badge.png"
     },
@@ -1956,7 +1957,8 @@
       "brandColor": "#DD1D21",
       "symbolName": "bolt.fill",
       "countries": [
-        "HK"
+        "HK",
+        "SG"
       ]
     },
     {
@@ -2068,6 +2070,81 @@
       "symbolName": "bolt.fill",
       "countries": [
         "HK"
+      ]
+    },
+    {
+      "id": "sp-mobility",
+      "displayName": "SP Mobility",
+      "aliases": [
+        "SP Mobility",
+        "SP Group"
+      ],
+      "parser": null,
+      "rank": 117,
+      "brandColor": "#ED1C24",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "SG"
+      ]
+    },
+    {
+      "id": "charge-plus",
+      "displayName": "Charge+",
+      "aliases": [
+        "Charge+",
+        "Charge Plus"
+      ],
+      "parser": null,
+      "rank": 118,
+      "brandColor": "#00B140",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "SG"
+      ]
+    },
+    {
+      "id": "cdg-engie",
+      "displayName": "ComfortDelGro Engie",
+      "aliases": [
+        "ComfortDelGro Engie",
+        "CDG Engie",
+        "Engie"
+      ],
+      "parser": null,
+      "rank": 119,
+      "brandColor": "#005EB8",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "SG"
+      ]
+    },
+    {
+      "id": "strides-ytl",
+      "displayName": "Strides YTL",
+      "aliases": [
+        "Strides YTL",
+        "YTL PowerSeraya"
+      ],
+      "parser": null,
+      "rank": 120,
+      "brandColor": "#F26522",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "SG"
+      ]
+    },
+    {
+      "id": "volt-sg",
+      "displayName": "Volt",
+      "aliases": [
+        "Volt Singapore"
+      ],
+      "parser": null,
+      "rank": 121,
+      "brandColor": "#FFC20E",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "SG"
       ]
     },
     {
