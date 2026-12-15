@@ -1,5 +1,5 @@
 {
-  "version": 61,
+  "version": 62,
   "updatedAt": "2026-12-15",
   "sourceNote": "依 2025–2026 台灣充電市場公開報導與 AmpGO／Analytics OCR 回報整理；含全國特急電、EVRun、淞和快充、Acon-eco、EVAPE、ECAR、INPOWER 等。 Operators may include countries[] for picker filtering by device region.",
   "operators": [
@@ -3066,6 +3066,24 @@
         "TW",
         "JP"
       ]
+    },
+    {
+      "id": "kepco",
+      "displayName": "KEPCO",
+      "aliases": [
+        "한국전력공사",
+        "韓國電力公社",
+        "KEPCO"
+      ],
+      "parser": "generic",
+      "rank": 200,
+      "brandColor": "#004B9B",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "KR"
+      ],
+      "verified": true,
+      "logoUrl": null
     }
   ]
 }
