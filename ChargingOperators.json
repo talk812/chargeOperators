@@ -1,6 +1,6 @@
 {
-  "version": 57,
-  "updatedAt": "2026-12-10",
+  "version": 58,
+  "updatedAt": "2026-12-15",
   "sourceNote": "依 2025–2026 台灣充電市場公開報導與 AmpGO／Analytics OCR 回報整理；含全國特急電、EVRun、淞和快充、Acon-eco、EVAPE、ECAR、INPOWER 等。 Operators may include countries[] for picker filtering by device region.",
   "operators": [
     {
@@ -82,7 +82,8 @@
       "symbolName": "bolt.fill",
       "countries": [
         "TW",
-        "JP"
+        "JP",
+        "HK"
       ],
       "logoUrl": "https://raw.githubusercontent.com/talk812/chargeOperators/main/logos/tesla-badge.png"
     },
@@ -1905,6 +1906,168 @@
       "symbolName": "bolt.fill",
       "countries": [
         "TW"
+      ]
+    },
+    {
+      "id": "hk-ev-power",
+      "displayName": "E-Charge 易充站",
+      "aliases": [
+        "E-Charge",
+        "易充站",
+        "香港電動能源",
+        "Hong Kong EV Power",
+        "HKEV"
+      ],
+      "parser": null,
+      "rank": 107,
+      "brandColor": "#00A651",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "cornerstone-go",
+      "displayName": "Cornerstone GO",
+      "aliases": [
+        "Cornerstone GO",
+        "Cornerstone",
+        "基石科技",
+        "基石電動車充電"
+      ],
+      "parser": null,
+      "rank": 108,
+      "brandColor": "#005BAA",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "shell-recharge",
+      "displayName": "Shell Recharge",
+      "aliases": [
+        "Shell Recharge",
+        "香港蜆殼",
+        "Shell Hong Kong"
+      ],
+      "parser": null,
+      "rank": 109,
+      "brandColor": "#DD1D21",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "clpe",
+      "displayName": "中電源動 CLPe",
+      "aliases": [
+        "CLPe",
+        "中電源動",
+        "中電"
+      ],
+      "parser": null,
+      "rank": 110,
+      "brandColor": "#00A651",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "cr-supercharge",
+      "displayName": "潤超充",
+      "aliases": [
+        "潤超充",
+        "CR Supercharge",
+        "華潤充電"
+      ],
+      "parser": null,
+      "rank": 111,
+      "brandColor": "#C8102E",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "mtr",
+      "displayName": "港鐵 MTR",
+      "aliases": [
+        "港鐵",
+        "MTR",
+        "香港鐵路",
+        "Jove"
+      ],
+      "parser": null,
+      "rank": 112,
+      "brandColor": "#A71930",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "sino-express",
+      "displayName": "中匯智能",
+      "aliases": [
+        "中匯智能",
+        "Sino Express"
+      ],
+      "parser": null,
+      "rank": 113,
+      "brandColor": "#F26522",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "evmega",
+      "displayName": "evMega 舒麥加",
+      "aliases": [
+        "evMega",
+        "舒麥加"
+      ],
+      "parser": null,
+      "rank": 114,
+      "brandColor": "#00B0B9",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "sinopec",
+      "displayName": "中石化 Sinopec",
+      "aliases": [
+        "中石化",
+        "Sinopec",
+        "中國石化"
+      ],
+      "parser": null,
+      "rank": 115,
+      "brandColor": "#ED1C24",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "halo-energy",
+      "displayName": "希路能源 Halo",
+      "aliases": [
+        "希路能源",
+        "Halo Energy",
+        "Halo"
+      ],
+      "parser": null,
+      "rank": 116,
+      "brandColor": "#FFC20E",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
       ]
     },
     {
