@@ -1,5 +1,5 @@
 {
-  "version": 60,
+  "version": 61,
   "updatedAt": "2026-12-15",
   "sourceNote": "依 2025–2026 台灣充電市場公開報導與 AmpGO／Analytics OCR 回報整理；含全國特急電、EVRun、淞和快充、Acon-eco、EVAPE、ECAR、INPOWER 等。 Operators may include countries[] for picker filtering by device region.",
   "operators": [
@@ -2475,6 +2475,582 @@
       "symbolName": "bolt.fill",
       "countries": [
         "SG"
+      ]
+    },
+    {
+      "id": "hk-housing-dept",
+      "displayName": "房屋署",
+      "aliases": [
+        "房屋署",
+        "Hong Kong Housing Department"
+      ],
+      "parser": null,
+      "rank": 144,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "nan-fung",
+      "displayName": "南豐 Nan Fung",
+      "aliases": [
+        "南豐",
+        "Nan Fung"
+      ],
+      "parser": null,
+      "rank": 145,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "sogo-hk",
+      "displayName": "崇光 SOGO",
+      "aliases": [
+        "崇光",
+        "SOGO Hong Kong"
+      ],
+      "parser": null,
+      "rank": 146,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "lhc-new-energy",
+      "displayName": "環電嘉 LHC",
+      "aliases": [
+        "環電嘉",
+        "LHC New Energy"
+      ],
+      "parser": null,
+      "rank": 147,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "lets-charge",
+      "displayName": "Let's Charge",
+      "aliases": [
+        "Let's Charge"
+      ],
+      "parser": null,
+      "rank": 148,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "hk-airport-authority",
+      "displayName": "機場管理局",
+      "aliases": [
+        "香港機場管理局",
+        "Airport Authority Hong Kong"
+      ],
+      "parser": null,
+      "rank": 149,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "hk-housing-society",
+      "displayName": "房協",
+      "aliases": [
+        "香港房屋協會",
+        "Hong Kong Housing Society"
+      ],
+      "parser": null,
+      "rank": 150,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "wilson-parking",
+      "displayName": "威信停車場",
+      "aliases": [
+        "威信停車場",
+        "Wilson Parking"
+      ],
+      "parser": null,
+      "rank": 151,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "i-charge",
+      "displayName": "一里通 I-Charge",
+      "aliases": [
+        "一里通",
+        "I-Charge"
+      ],
+      "parser": null,
+      "rank": 152,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "henderson",
+      "displayName": "恒基 Henderson",
+      "aliases": [
+        "恒基",
+        "Henderson"
+      ],
+      "parser": null,
+      "rank": 153,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "kineta",
+      "displayName": "KINETA 森那美",
+      "aliases": [
+        "KINETA",
+        "森那美"
+      ],
+      "parser": null,
+      "rank": 154,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "marsbu",
+      "displayName": "馬斯寶 Marsbu",
+      "aliases": [
+        "馬斯寶",
+        "Marsbu"
+      ],
+      "parser": null,
+      "rank": 155,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "the-point",
+      "displayName": "The Point",
+      "aliases": [
+        "The Point"
+      ],
+      "parser": null,
+      "rank": 156,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "xeco",
+      "displayName": "XECO",
+      "aliases": [
+        "XECO"
+      ],
+      "parser": null,
+      "rank": 157,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "hk-lcsd",
+      "displayName": "康文署",
+      "aliases": [
+        "康樂及文化事務署",
+        "LCSD"
+      ],
+      "parser": null,
+      "rank": 158,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "mercedes-eq",
+      "displayName": "Mercedes-EQ",
+      "aliases": [
+        "Mercedes-EQ"
+      ],
+      "parser": null,
+      "rank": 159,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "wealth-generation",
+      "displayName": "新世代國際",
+      "aliases": [
+        "新世代國際",
+        "Wealth Generation"
+      ],
+      "parser": null,
+      "rank": 160,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "asgard",
+      "displayName": "Asgard",
+      "aliases": [
+        "Asgard"
+      ],
+      "parser": null,
+      "rank": 161,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "gcss",
+      "displayName": "全港充 GCSS",
+      "aliases": [
+        "全港充",
+        "GCSS"
+      ],
+      "parser": null,
+      "rank": 162,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "crazy-charge",
+      "displayName": "Crazy Charge",
+      "aliases": [
+        "Crazy Charge"
+      ],
+      "parser": null,
+      "rank": 163,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "petrochina-hk",
+      "displayName": "中國石油（香港）",
+      "aliases": [
+        "中國石油",
+        "PetroChina Hong Kong"
+      ],
+      "parser": null,
+      "rank": 164,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "shun-shing",
+      "displayName": "信誠科技工程",
+      "aliases": [
+        "信誠科技工程",
+        "Shun Shing"
+      ],
+      "parser": null,
+      "rank": 165,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "amano-parking",
+      "displayName": "安滿停車場",
+      "aliases": [
+        "安滿停車場",
+        "Amano Parking"
+      ],
+      "parser": null,
+      "rank": 166,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "bafang-laidian",
+      "displayName": "八方來電",
+      "aliases": [
+        "八方來電"
+      ],
+      "parser": null,
+      "rank": 167,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "ocean-park-hk",
+      "displayName": "海洋公園",
+      "aliases": [
+        "海洋公園",
+        "Ocean Park"
+      ],
+      "parser": null,
+      "rank": 168,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "pony-charge",
+      "displayName": "小馬快充",
+      "aliases": [
+        "小馬快充",
+        "Pony Fast Charging"
+      ],
+      "parser": null,
+      "rank": 169,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "yohm",
+      "displayName": "YoHm",
+      "aliases": [
+        "YoHm"
+      ],
+      "parser": null,
+      "rank": 170,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "smart-charge",
+      "displayName": "Smart Charge 全線充",
+      "aliases": [
+        "Smart Charge",
+        "全線充"
+      ],
+      "parser": null,
+      "rank": 171,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "cr-power",
+      "displayName": "潤心充",
+      "aliases": [
+        "潤心充",
+        "CR Power"
+      ],
+      "parser": null,
+      "rank": 172,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "kmb",
+      "displayName": "九巴 KMB",
+      "aliases": [
+        "九巴",
+        "九龍巴士",
+        "KMB"
+      ],
+      "parser": null,
+      "rank": 173,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "fast-ev-charging-hk",
+      "displayName": "快充香港",
+      "aliases": [
+        "快充香港",
+        "FAST EV CHARGING HK"
+      ],
+      "parser": null,
+      "rank": 174,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "evx",
+      "displayName": "EVX",
+      "aliases": [
+        "EVX"
+      ],
+      "parser": null,
+      "rank": 175,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "express-charge",
+      "displayName": "Express Charge",
+      "aliases": [
+        "Express Charge"
+      ],
+      "parser": null,
+      "rank": 176,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "triterra",
+      "displayName": "3T 充電 TriTerra",
+      "aliases": [
+        "3T 充電",
+        "TriTerra"
+      ],
+      "parser": null,
+      "rank": 177,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "oggo-energy",
+      "displayName": "奧高新能源",
+      "aliases": [
+        "奧高新能源",
+        "OGGO Energy"
+      ],
+      "parser": null,
+      "rank": 178,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "inchcape-hk",
+      "displayName": "英之傑 Inchcape",
+      "aliases": [
+        "英之傑",
+        "Inchcape"
+      ],
+      "parser": null,
+      "rank": 179,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "ev-life",
+      "displayName": "電動生活 EV Life",
+      "aliases": [
+        "電動生活",
+        "EV Life"
+      ],
+      "parser": null,
+      "rank": 180,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "a1-workman",
+      "displayName": "精英師傅 A1",
+      "aliases": [
+        "精英師傅",
+        "A1 Workman"
+      ],
+      "parser": null,
+      "rank": 181,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "id": "nti-express",
+      "displayName": "NTI 快速汽車護理",
+      "aliases": [
+        "NTI快速汽車護理",
+        "NTI Express"
+      ],
+      "parser": null,
+      "rank": 182,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "HK"
       ]
     },
     {
