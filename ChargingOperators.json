@@ -1,6 +1,6 @@
 {
-  "version": 62,
-  "updatedAt": "2026-12-15",
+  "version": 63,
+  "updatedAt": "2026-12-24",
   "sourceNote": "依 2025–2026 台灣充電市場公開報導與 AmpGO／Analytics OCR 回報整理；含全國特急電、EVRun、淞和快充、Acon-eco、EVAPE、ECAR、INPOWER 等。 Operators may include countries[] for picker filtering by device region.",
   "operators": [
     {
@@ -3081,6 +3081,22 @@
       "symbolName": "bolt.fill",
       "countries": [
         "KR"
+      ],
+      "verified": true,
+      "logoUrl": null
+    },
+    {
+      "id": "jie-neng",
+      "displayName": "傑能電控",
+      "aliases": [
+        "傑能電控有限公司"
+      ],
+      "parser": "generic",
+      "rank": 201,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "TW"
       ],
       "verified": true,
       "logoUrl": null
