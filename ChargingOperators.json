@@ -1,6 +1,6 @@
 {
-  "version": 63,
-  "updatedAt": "2026-12-24",
+  "version": 64,
+  "updatedAt": "2026-12-25",
   "sourceNote": "依 2025–2026 台灣充電市場公開報導與 AmpGO／Analytics OCR 回報整理；含全國特急電、EVRun、淞和快充、Acon-eco、EVAPE、ECAR、INPOWER 等。 Operators may include countries[] for picker filtering by device region.",
   "operators": [
     {
@@ -345,7 +345,9 @@
         "遠傳 FET",
         "Charge Anywhere",
         "ChargeAnywhere",
-        "遠傳 Charge Anywhere"
+        "遠傳 Charge Anywhere",
+        "遠傳電動車",
+        "遠傳電動車充電服務"
       ],
       "parser": null,
       "rank": 18,
