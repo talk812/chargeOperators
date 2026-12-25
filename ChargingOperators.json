@@ -3102,6 +3102,24 @@
       ],
       "verified": true,
       "logoUrl": null
+    },
+    {
+      "id": "carday",
+      "displayName": "CARDAY 天天停車",
+      "aliases": [
+        "耐思尼",
+        "Nexuni",
+        "CARDAY"
+      ],
+      "parser": "generic",
+      "rank": 202,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
+      "countries": [
+        "TW"
+      ],
+      "verified": true,
+      "logoUrl": null
     }
   ]
 }
