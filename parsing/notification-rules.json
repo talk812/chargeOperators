@@ -1,0 +1,164 @@
+{
+  "$schema": "./notification-rules.schema.json",
+  "schemaVersion": 1,
+  "version": 2,
+  "updatedAt": "2026-12-27",
+  "sourceNote": "Notification parsing rules. Parsed on device; notification text never leaves the device.",
+  "androidPackages": [
+    {
+      "package": "com.u_power",
+      "brand": "U-POWER"
+    },
+    {
+      "package": "com.fortune.charging.byFrihed",
+      "brand": "EVALUE"
+    },
+    {
+      "package": "com.tw.evoasis.cpms.app",
+      "brand": "EVOASIS"
+    },
+    {
+      "package": "com.noodoe",
+      "brand": "Noodoe"
+    },
+    {
+      "package": "com.denden.dendenapp",
+      "brand": "AmpGO"
+    },
+    {
+      "package": "tw.com.luxgen.evtsp.remote",
+      "brand": "LUXGEN LuxClub"
+    }
+  ],
+  "keywords": {
+    "marketing": [
+      "優惠",
+      "促銷",
+      "折價",
+      "折扣碼",
+      "立即領取",
+      "會員日",
+      "維修",
+      "保養",
+      "系統維護",
+      "優惠券",
+      "行銷",
+      "promo",
+      "coupon",
+      "maintenance",
+      "キャンペーン",
+      "割引",
+      "メンテナンス",
+      "單筆滿"
+    ],
+    "completion": [
+      "充電完成",
+      "充電結束",
+      "結束充電",
+      "已結束充電",
+      "已完成充電",
+      "完成充電",
+      "充電已完成",
+      "充電已結束",
+      "充電已停止",
+      "已停止充電",
+      "充電が完了",
+      "充電完了",
+      "充電終了",
+      "charge complete",
+      "charging complete",
+      "charging finished",
+      "charging session completed",
+      "charging session has ended"
+    ],
+    "nudge": [
+      "度數",
+      "充電度數",
+      "訂單金額",
+      "充電費用",
+      "發票金額"
+    ],
+    "start": [
+      "開始充電"
+    ],
+    "startCancelledBy": [
+      "結束",
+      "完成"
+    ]
+  },
+  "patterns": {
+    "chargingWording": {
+      "regex": "隨插即充|充電服務|充電能量|充電金額|充電費|充電度數|充電量|充電電量|充電訂單|共用電|充電\\s*[0-9.]+\\s*(?:度|kWh)|charging session",
+      "flags": [
+        "i"
+      ]
+    },
+    "progressWording": {
+      "regex": "充電中(?!心)|充電進度|目前(?:充電|度數|電量|已充)|開始充電|預計|預估|剩餘|充電を開始|charging (?:has )?started|charging in progress|is charging",
+      "flags": [
+        "i"
+      ]
+    }
+  },
+  "pushShapes": {
+    "endStamp": [
+      {
+        "id": "ampgo-evoasis-stamp",
+        "regex": "您於\\s*((?:\\d{4}/)?\\d{1,2}/\\d{1,2}\\s*(?:時間\\s*)?\\d{1,2}:\\d{2})\\s*在"
+      }
+    ],
+    "autoClosedClock": [
+      {
+        "id": "uspace-auto-close",
+        "regex": "已於\\s*(\\d{1,2}:\\d{2})\\s*自動結單"
+      }
+    ],
+    "dateOnlyDone": [
+      {
+        "id": "tail-date-only",
+        "regex": "您於\\s*(\\d{1,2}/\\d{1,2})\\s*完成"
+      }
+    ],
+    "splitStation": [
+      {
+        "id": "ampgo-split-station",
+        "regex": "在\\s*「([^」|｜]+?)\\s*[|｜][^」]*」"
+      }
+    ],
+    "splitVendor": [
+      {
+        "id": "ampgo-split-vendor",
+        "regex": "在\\s*「[^」|｜]+[|｜]\\s*([^」]+?)\\s*」"
+      }
+    ],
+    "quotedStation": [
+      {
+        "id": "quoted-station",
+        "regex": "在\\s*「([^」]{2,40})」"
+      }
+    ],
+    "stationPhrase": [
+      {
+        "id": "uspace-using-service",
+        "regex": "在\\s*([^\\n，,。「」]{2,30}?)\\s*使用充電服務"
+      },
+      {
+        "id": "uspace-dedicated-pile",
+        "regex": "在\\s*([^\\n，,。]{2,30}?)(?:充電站)?專用樁"
+      }
+    ],
+    "stationBeforeStart": [
+      {
+        "id": "station-before-start",
+        "regex": "於\\s*([^\\n，,]{2,40}?)\\s*開始充電"
+      }
+    ],
+    "energyLabel": [
+      {
+        "id": "energy-label",
+        "regex": "充電度數\\s*[:：]?\\s*([0-9]{1,3}(?:,[0-9]{3})+(?:\\.[0-9]+)?|[0-9]+(?:\\.[0-9]+)?)(?![0-9.])(?!,[0-9]{1,2}(?![0-9]))"
+      }
+    ]
+  },
+  "operatorFields": []
+}
