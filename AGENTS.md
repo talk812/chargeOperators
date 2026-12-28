@@ -18,11 +18,13 @@ Shape of the file: a JSON object with integer `version`, `updatedAt`, `sourceNot
 
 **What.** `scripts/check_catalog_version.py`, run by `.github/workflows/catalog-version.yml` on every pull request and on every push to `main`. For each first-parent commit in `CATALOG_BASE..HEAD`, the script compares that commit's `operators` array with its parent's. A change means `version` must be an integer strictly greater than the parent's. Skipping integers is allowed (7 to 9 passes). The same integer fails (7 to 7). A JSON boolean fails (the script rejects `bool` because Python treats it as an `int`). Object key order is ignored; array order counts. An unchanged `operators` array may keep the same `version`. The app downloads a new catalog only when `version` increases, so a commit the app must see has to raise it. A later commit that raises `version` does not excuse an earlier commit in the same range that changed `operators` without raising it.
 
-**Why.** Six commits edited operators and left `version` unchanged, so clients that key off `version` never fetched them: `ed9516d` and `f522cba` (7 to 7), `7b8951c` and `5a29215` (14 to 14), `caa24ef` (24 to 24, author `站點目錄更新`). The sixth miss, `9248319`, added CARDAY directly on main at v64 despite a failing push check. #5 (`33e37eda`) bumped to v65 so cached clients could fetch CARDAY. The workflow expects all six misses to fail and `111e02a` to pass.
+**Why.** Six commits edited operators and left `version` unchanged, so clients that key off `version` never fetched them: `ed9516d` and `f522cba` (7 to 7), `7b8951c` and `5a29215` (14 to 14), `caa24ef` (24 to 24, author `站點目錄更新`). The sixth miss, `9248319`, added CARDAY directly on main at v64 despite a failing push check. #5 (`33e37eda`) bumped to v65 so cached clients could fetch CARDAY. The workflow expects the first five misses to fail and `111e02a` to pass. Replay `9248319` manually (see below).
 
 **Replay.** Run `python3 scripts/check_catalog_version.py --commit 9248319` (exit 1). Repeat with `e7ec1d16` (v64) and `33e37eda` (v65), each exit 0. The repair does not erase the earlier failure.
 
-**Fix.** In the commit that changes `operators`, set `version` to an integer greater than the parent catalog's `version`. Re-run `python3 scripts/check_catalog_version.py`. Leave the script and the pinned SHAs alone.
+The same script also checks `parsing/notification-rules.json`. When a commit changes that file and its parent already has it, the file's `version` must be an integer strictly greater than the parent's. Byte-identical content may keep its `version`. Adding the file for the first time passes. Removing it fails. Because `catalog-version.yml` already runs this script as the required `version-increases` check, a pull request that changes the published rules without raising their `version` is blocked without any workflow edit. This does not prove where the rules came from: matching the bytes and merged SHA against the private ChargingWallet repo stays a manual pre-release step (see below).
+
+**Fix.** In the commit that changes `operators` or `parsing/notification-rules.json`, set that file's `version` to an integer greater than the parent's. Re-run `python3 scripts/check_catalog_version.py`. Leave the script and the pinned SHAs alone.
 
 ## `updatedAt` is a calendar day
 
@@ -38,13 +40,19 @@ Test in ChargingWallet first. Merge the source into ChargingWallet `main` before
 
 **Known exception, 2026-12-28.** `fc75cfb` published notification v2 from draft #487 (`50a347e8`, iOS unverified). ChargingWallet `2aa31b2b` still had v1 from #458 (`b039b00f`). Leave live v2 unchanged by owner decision. Downloading JSON cannot update a classifier or its stitching logic.
 
-**Required before the next notification release.** Run ChargingWallet's `scripts/check_notification_rules.py` and both platforms' tests. Then run this manual check from chargeOperators and require exit 0 before publishing. It checks ancestry against the local remote-tracking ref and compares the working file with the committed original. Missing history or a missing clone blocks release. It stays outside ordinary PR and push CI.
+**Required before the next notification release.** Run ChargingWallet's `scripts/check_notification_rules.py` and both platforms' tests. Then run this manual check from chargeOperators and require exit 0 before publishing. It checks ancestry against the local remote-tracking ref and compares the working file with the committed original. It then compares the candidate with the published `origin/main:parsing/notification-rules.json` (or `--base-ref`): when the bytes differ, the candidate `version` must be a strictly greater integer, so copying the merged v1 over the live v2, or changing v2 without raising it to v3, fails. With `--prove SHA` the comparison uses that commit's parent, and a parent without the file counts as nothing published. Exit 1 is a real rejection (unmerged source, different bytes, version not increased). Exit 2 is a setup or Git error (missing clone, unknown SHA, unreadable history), so a replay that exits 2 proves nothing. Missing history or a missing clone blocks release. It stays outside ordinary PR and push CI.
 
 ```sh
 python3 scripts/check_notification_rules_release.py --wallet-repo ../ChargingWallet --source-sha "$MERGED_SHA"
 ```
 
-**Historical replay.** Both commands must exit 1 against the patrol snapshot. The first detects different bytes. The second rejects identical bytes from an unmerged draft. Ancestry follows the clone's current `origin/main`. There was no v1 publication here before `fc75cfb`.
+After committing the candidate in chargeOperators, check the committed bytes too and require exit 0:
+
+```sh
+python3 scripts/check_notification_rules_release.py --wallet-repo ../ChargingWallet --source-sha "$MERGED_SHA" --prove "$(git rev-parse HEAD)"
+```
+
+**Historical replay.** Both commands must exit 1, not 2, against the patrol snapshot. The first detects different bytes. The second rejects identical bytes from an unmerged draft. Ancestry follows the clone's current `origin/main`. There was no v1 publication here before `fc75cfb`.
 
 ```sh
 python3 scripts/check_notification_rules_release.py --prove fc75cfb --source-sha 2aa31b2b
@@ -70,13 +78,15 @@ PY
 )
 ```
 
-Also load the candidate via the OTA cache on both old platforms without upgrading their code. Replay these EVALUE cases from #487 and attach actual outcomes before release. Block publication if any fail.
+Also load the candidate via the OTA cache on both old platforms without upgrading their code. Replay the three inputs in ChargingWallet `shared/notifications/legacy-ota-cases.json` from #487 on both old platforms and on the new classifier, and attach the actual outcomes before release.
 
-| Input | Expected behavior |
-| --- | --- |
-| 即日起於指定站點開始充電，單筆滿20度送10點 | Ignore the ad and open no charge. |
-| 充電完成，充電度數22.8度，共計148元。單筆滿20度送10點 | Retain 22.8 kWh and 148 TWD, excluding the promotion. |
-| During an open charge, send 單筆滿20度送10點。活動詳情請見粉專 | Still ignored after stitching, no inherited location or closure of the open charge. |
+The table separates what the new classifier should do from what old clients are already known to do with the live v2 rules. Old clients keep their classifier and stitching code, so they do not produce the new-classifier results. For old clients, compare the recorded outcomes with the old-client baseline in `legacy-ota-cases.json`. Block publication on a regression from that baseline or on a difference Cheng Wei has not approved, not merely because an old client differs from the new classifier.
+
+| Input | New classifier expected behavior | Old-client baseline with live v2 (`legacy-ota-cases.json`) |
+| --- | --- | --- |
+| `pure-ad`: 單筆滿20度送10點。活動詳情請見粉專 | Ignore the ad and open no charge. | `tier: ignore`, `kWh: 20` (the ad's 20 is kept even when ignored). |
+| `bill-with-ad`: a finished-charge bill of 8.36 kWh and 58 TWD followed by 單筆滿20度送10點 | Retain the bill's 8.36 kWh and 58 TWD, excluding the promotion. | `tier: assist`, `cost: 58`, `kWh: 20` (the promotion's 20 replaces the bill's 8.36). |
+| `ad-during-open-charge`: start notice, then 單筆滿20度送10點。活動詳情請見粉專 | Still ignored after stitching, no inherited location or closure of the open charge. | `tier: assist`, station inherited as 桃園名人堂花園大飯店, `kWh: 20`. |
 
 ## Open judgment calls
 
