@@ -51,12 +51,17 @@ def rules_version(data, label):
 
 
 def blob_or_none(repo, rev, path):
-    exists = subprocess.run(
-        ["git", "-C", repo, "cat-file", "-e", f"{rev}:{path}"], capture_output=True
-    )
-    if exists.returncode != 0:
+    """Return the blob, or None only when the path is absent from that commit."""
+    listed = git(repo, "ls-tree", "--name-only", rev, "--", path).decode().strip()
+    if not listed:
         return None
     return git(repo, "cat-file", "blob", f"{rev}:{path}")
+
+
+def reject_shallow():
+    for repo, name in ((ROOT, "chargeOperators"),):
+        if git(repo, "rev-parse", "--is-shallow-repository").decode().strip() == "true":
+            raise ValueError(f"{name} is a shallow clone; fetch full history before checking.")
 
 
 def check_increases(candidate, published, label, published_label):
@@ -83,6 +88,7 @@ def main():
     parser.add_argument("--base-ref", default=MAIN,
                         help="published ref to compare version against (default: origin/main)")
     args = parser.parse_args()
+    reject_shallow()
     wallet = args.wallet_repo.resolve()
     if not (wallet / ".git").exists():
         setup_exit(f"ChargingWallet clone not found at {wallet}. Set --wallet-repo.")
@@ -107,11 +113,13 @@ def main():
 
     # Compare with what is already published: origin/main, or for --prove the replayed commit's parent.
     if args.prove and args.base_ref == MAIN:
-        parent = subprocess.run(
-            ["git", "-C", str(ROOT), "rev-parse", "--verify", "--quiet", f"{resolve(ROOT, args.prove)}^"],
-            capture_output=True,
-        )
-        published_rev = parent.stdout.decode().strip() or None
+        proved = resolve(ROOT, args.prove)
+        parents = git(ROOT, "rev-list", "--parents", "-n", "1", proved).decode().split()
+        if len(parents) > 1:
+            # Fails (exit 2) when the parent object is missing, instead of treating it as nothing published.
+            published_rev = git(ROOT, "rev-parse", "--verify", f"{parents[1]}^{{commit}}").decode().strip()
+        else:
+            published_rev = None  # root commit: nothing published before it
     else:
         published_rev = git(ROOT, "rev-parse", "--verify", f"{args.base_ref}^{{commit}}").decode().strip()
     published = blob_or_none(ROOT, published_rev, RULES) if published_rev else None
