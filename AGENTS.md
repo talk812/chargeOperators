@@ -88,9 +88,11 @@ No check enforces these. Leave them unless Cheng Wei asks for a change.
 - White-badge marks in `logos/src/marks.py` use background `#FFFFFF`: `icharging`, `starship`, `teld`, `star-charge`, `acon-eco`, `jinpower`. Their `brandColor` stays the accent (`#C11919`, `#2B6FE0`, `#19A3E0`, `#FFB300`, `#1E8FD0`, `#1E6FC8`).
 - Apps cache a logo by URL. Replacing one means a new filename and a new `logoUrl`. `logos/src/render.py` says a changed mark gets a new filename: bump the suffix in `FILE` (the template is `{id}-badge.png`). Past publish: `d3c8e6b` replaced `logos/evoasis.png` with `logos/evoasis-badge.png` and pointed `logoUrl` at the new path. No workflow checks this.
 
-## Checks are not GitHub-required
+## `main` requires a pull request and `version-increases`
 
-When this file was written, `main` had branch protection off and an empty required-status-check list. The two workflows still run. After you push, open the Actions run. A red job is fixed in the catalog (or in whatever the check printed), then re-run. If you think a check is wrong, tell Cheng Wei and leave the check unchanged.
+Since 2026-12-28, branch protection on `main` requires a pull request and a passing `version-increases` check, and applies to admins too, so direct pushes to `main` are refused. `9248319` reached `main` by direct push while its push check was red. The historical list in `.github/workflows/catalog-version.yml` still lacks `9248319`: the gardening push was rejected because the token has no `workflow` scope. Replay it with `python3 scripts/check_catalog_version.py --commit 9248319`.
+
+Before that date, `main` had branch protection off and an empty required-status-check list. The two workflows still run. After you push, open the Actions run. A red job is fixed in the catalog (or in whatever the check printed), then re-run. If you think a check is wrong, tell Cheng Wei and leave the check unchanged.
 
 ## Related repos
 
