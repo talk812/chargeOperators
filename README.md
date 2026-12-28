@@ -5,18 +5,11 @@
 ## 資料流
 
 1. **編輯目錄**：在此 repo 修改 `ChargingOperators.json`，遞增 `version` 與 `updatedAt`
-2. **Push 此 repo**：`git push` → App 透過 `raw.githubusercontent.com` 拉取更新
-3. **同步到 App bundle**：在 ChargingWallet 執行 `./scripts/sync_operator_catalog.sh pull`
-4. **發版**：ChargingWallet 內建副本隨 App 版本釋出
+2. **開 PR**：從 `main` 開分支提交，開 pull request。`main` 禁止直接 push。
+3. **通過檢查並合併**：PR 必須通過必要檢查 `version-increases`，且分支須與 `main` 同步，再合併。
+4. **App 下載**：合併後 App 透過 `raw.githubusercontent.com` 拉取更新，不需要同步到 App 內建副本。
 
-若在 ChargingWallet 開發時先改了 bundle，推送前請：
-
-```bash
-cd /path/to/ChargingWallet
-./scripts/sync_operator_catalog.sh push
-cd ~/Documents/chargeOperators
-git add ChargingOperators.json && git commit -m "catalog: vN ..." && git push
-```
+規則見 [AGENTS.md](AGENTS.md)。
 
 ## Schema
 
