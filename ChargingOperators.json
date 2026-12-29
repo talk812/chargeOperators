@@ -1,6 +1,6 @@
 {
-  "version": 65,
-  "updatedAt": "2026-12-26",
+  "version": 66,
+  "updatedAt": "2026-12-29",
   "sourceNote": "依 2025–2026 台灣充電市場公開報導與 AmpGO／Analytics OCR 回報整理；含全國特急電、EVRun、淞和快充、Acon-eco、EVAPE、ECAR、INPOWER 等。 Operators may include countries[] for picker filtering by device region.",
   "operators": [
     {
@@ -3115,6 +3115,25 @@
       "rank": 202,
       "brandColor": "#6B7280",
       "symbolName": "bolt.fill",
+      "countries": [
+        "TW"
+      ],
+      "verified": true,
+      "logoUrl": null
+    },
+    {
+      "id": "zheng-hao-ting",
+      "displayName": "正好停",
+      "aliases": [
+        "正好停",
+        "正好停股份有限公司",
+        "正好停停車場",
+        "Zheng Hao Ting"
+      ],
+      "parser": "generic",
+      "rank": 203,
+      "brandColor": "#546E7A",
+      "symbolName": "parkingsign.circle.fill",
       "countries": [
         "TW"
       ],
