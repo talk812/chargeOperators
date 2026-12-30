@@ -1,5 +1,5 @@
 {
-  "version": 66,
+  "version": 67,
   "updatedAt": "2026-12-29",
   "sourceNote": "依 2025–2026 台灣充電市場公開報導與 AmpGO／Analytics OCR 回報整理；含全國特急電、EVRun、淞和快充、Acon-eco、EVAPE、ECAR、INPOWER 等。 Operators may include countries[] for picker filtering by device region.",
   "operators": [
@@ -3134,6 +3134,23 @@
       "rank": 203,
       "brandColor": "#546E7A",
       "symbolName": "parkingsign.circle.fill",
+      "countries": [
+        "TW"
+      ],
+      "verified": true,
+      "logoUrl": null
+    },
+    {
+      "id": "treenet",
+      "displayName": "TREENET",
+      "aliases": [
+        "綠樹科技",
+        "Treenet"
+      ],
+      "parser": "generic",
+      "rank": 203,
+      "brandColor": "#6B7280",
+      "symbolName": "bolt.fill",
       "countries": [
         "TW"
       ],
