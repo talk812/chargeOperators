@@ -1,8 +1,8 @@
 {
   "$schema": "./notification-rules.schema.json",
   "schemaVersion": 1,
-  "version": 2,
-  "updatedAt": "2026-12-27",
+  "version": 3,
+  "updatedAt": "2027-01-02",
   "sourceNote": "Notification parsing rules. Parsed on device; notification text never leaves the device.",
   "androidPackages": [
     {
@@ -28,6 +28,10 @@
     {
       "package": "tw.com.luxgen.evtsp.remote",
       "brand": "LUXGEN LuxClub"
+    },
+    {
+      "package": "com.norion.icharging",
+      "brand": "iCharging"
     }
   ],
   "keywords": {
